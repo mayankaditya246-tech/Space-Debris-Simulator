@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Orbital Debris Collector
+Space Debris Simulator
 
 Small PyQt6 game I put together - you're flying a rocket in low Earth
 orbit and need to pick up a bunch of space junk before either falling out
@@ -477,7 +477,7 @@ class GameWidget(QWidget):
 class MainWindow(QMainWindow):
     def __init__(self):
         super().__init__()
-        self.setWindowTitle("Orbital Debris Collector")
+        self.setWindowTitle("Space Debris Simulator")
         self.game = GameWidget()
         self.setCentralWidget(self.game)
         self.setFixedSize(WIDTH, HEIGHT)
